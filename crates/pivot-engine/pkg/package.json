@@ -1,0 +1,7 @@
+{
+  "name": "pivot-engine",
+  "version": "0.1.0",
+  "main": "pivot_engine.js",
+  "types": "pivot_engine.d.ts",
+  "sideEffects": false
+}

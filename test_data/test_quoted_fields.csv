@@ -1,0 +1,8 @@
+产品名称,带逗号字段,"带引号字段,含逗号",数值,分组
+"苹果,手机","a,b,c","Hello ""World""",100,A
+"华为,平板","d,e,f","Test, 123",200,A
+小米手机,ghi,Normal,150,A
+"三星,手表","j,k,l","""Quoted""",250,B
+OPPO手机,mno,Text,180,B
+vivo手机,pqr,Value,220,B
+"荣耀,耳机","s,t,u","Multi, Line, Test",300,B
